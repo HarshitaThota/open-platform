@@ -3,7 +3,6 @@
   pkgs,
   lib,
   self,
-  inputs,
   ...
 }:
 {
@@ -25,7 +24,6 @@
     prettierd
     stylua
     direnv
-    inputs.agenix.packages.${pkgs.system}.default
     tailscale
     tldr
     uv

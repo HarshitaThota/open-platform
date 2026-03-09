@@ -7,7 +7,7 @@
   imports = [ ./nixvim.nix ];
 
   home.stateVersion = "25.11";
-  home.homeDirectory = "/Users/trevato";
+  home.homeDirectory = "/Users/harshitathota";
 
   programs.zsh = {
     enable = true;
@@ -75,15 +75,7 @@
   programs.ssh = {
     enable = true;
     enableDefaultConfig = false;
-    includes = [ "/Users/trevato/.colima/ssh_config" ];
-    matchBlocks = {
-      "vxrail" = {
-        host = "vxrail otavert-vxrail 10.0.0.44";
-        hostname = "otavert-vxrail";
-        user = "trevato";
-        identityFile = "~/.ssh/vxrail";
-      };
-    };
+    includes = [ "/Users/harshitathota/.colima/ssh_config" ];
   };
 
   programs.direnv = {
@@ -167,8 +159,8 @@
   programs.git = {
     enable = true;
     settings = {
-      user.name = "trevato";
-      user.email = "me@trevato.dev";
+      user.name = "HarshitaThota";
+      user.email = "hthota@espocorp.com";
       init.defaultBranch = "main";
       pull.rebase = true;
       push.autoSetupRemote = true;
@@ -185,10 +177,10 @@
     };
     includes = [
       {
-        condition = "gitdir:~/projects/inception/";
+        condition = "gitdir:~/Rome/";
         contents = {
-          user.name = "Trevor Dobbertin";
-          user.email = "tdobbertin@inceptionllc.com";
+          user.name = "HarshitaThota";
+          user.email = "hthota@espocorp.com";
         };
       }
     ];
@@ -400,8 +392,9 @@
     };
   };
 
-  home.file.".claude" = {
-    source = inputs.claude-config;
-    recursive = true;
-  };
+  # Claude config managed locally, not via flake input
+  # home.file.".claude" = {
+  #   source = inputs.claude-config;
+  #   recursive = true;
+  # };
 }

@@ -22,13 +22,11 @@
     nerd-fonts.symbols-only
   ];
 
-  modules.minecraft.enable = true;
-
   nixpkgs.hostPlatform = "aarch64-darwin";
   security.pam.services.sudo_local.touchIdAuth = true;
   nix.enable = false; # Required for Determinate Systems installer
-  users.users.trevato.home = "/Users/trevato";
-  system.primaryUser = "trevato";
+  users.users.harshitathota.home = "/Users/harshitathota";
+  system.primaryUser = "harshitathota";
 
   # macOS system defaults
   system.defaults = {
